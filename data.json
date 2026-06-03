@@ -1,0 +1,108 @@
+{
+  "site": {
+    "title": "Cabel Alexandre",
+    "subtitle": "Étudiant en BUT Génie électrique et informatique industrielle",
+    "description": "Portfolio personnel d'Alexandre Cabel, étudiant en BUT GEII."
+  },
+  "nav": [
+    { "label": "Accueil", "href": "#accueil", "active": true },
+    {
+      "label": "Mes Projets",
+      "href": "#projets",
+      "children": [
+        { "label": "Developper Lua", "href": "#lua" },
+        { "label": "SAÉ BUT 1", "href": "#sae" }
+      ]
+    },
+    {
+      "label": "Compétences",
+      "href": "#competences",
+      "children": [
+        { "label": "But1", "href": "#but1" }
+      ]
+    },
+    { "label": "Mon CV", "href": "#cv" }
+  ],
+  "hero": {
+    "title": "Portfolio",
+    "tagline": "Étudiant en BUT Génie électrique et informatique industrielle",
+    "cta": "Découvrir mes projets"
+  },
+  "projets": {
+    "title": "Mes Projets",
+    "sections": [
+      {
+        "id": "iut",
+        "title": "Projets d'IUT",
+        "items": [
+          {
+            "id": "sae",
+            "title": "SAÉ BUT 1",
+            "description": "Situation d'apprentissage et d'évaluation réalisée en première année de BUT GEII. Projet intégrant des compétences en électronique, informatique industrielle et automatisme.",
+            "tags": ["BUT GEII", "IUT", "Électronique"],
+            "href": "#sae"
+          }
+        ]
+      },
+      {
+        "id": "perso",
+        "title": "Projets personnels",
+        "items": [
+          {
+            "id": "lua",
+            "title": "Création d'un studio de développement",
+            "description": "Création et développement d'un studio spécialisé dans le scripting Lua pour Roblox Studio. Développement de jeux et expériences interactives sur la plateforme Roblox.",
+            "tags": ["Lua", "Roblox Studio", "Game Dev"],
+            "href": "https://studiodifferential.github.io/",
+            "external": true
+          }
+        ]
+      }
+    ]
+  },
+  "competences": {
+    "title": "Compétences",
+    "categories": [
+      {
+        "id": "but1",
+        "title": "BUT 1 — GEII",
+        "items": [
+          { "label": "Électronique analogique", "level": 70 },
+          { "label": "Informatique industrielle", "level": 75 },
+          { "label": "Automatisme", "level": 65 },
+          { "label": "Programmation C / Lua", "level": 80 },
+          { "label": "Réseaux industriels", "level": 60 },
+          { "label": "Mathématiques appliquées", "level": 72 }
+        ]
+      }
+    ]
+  },
+  "cv": {
+    "title": "Mon CV",
+    "intro": "Étudiant motivé en BUT GEII, passionné par l'électronique, l'informatique industrielle et le développement logiciel.",
+    "sections": [
+      {
+        "type": "formation",
+        "title": "Formation",
+        "items": [
+          {
+            "date": "2023 – présent",
+            "label": "BUT Génie Électrique et Informatique Industrielle",
+            "detail": "IUT — Formation en cours"
+          }
+        ]
+      },
+      {
+        "type": "experience",
+        "title": "Expérience",
+        "items": [
+          {
+            "date": "Personnel",
+            "label": "Studio de développement Lua / Roblox",
+            "detail": "Scripting, conception de jeux, gestion de projet"
+          }
+        ]
+      }
+    ]
+  }
+}
