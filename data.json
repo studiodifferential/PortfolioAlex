@@ -1,108 +1,130 @@
 {
-  "site": {
-    "title": "Cabel Alexandre",
-    "subtitle": "Étudiant en BUT Génie électrique et informatique industrielle",
-    "description": "Portfolio personnel d'Alexandre Cabel, étudiant en BUT GEII."
+  "identite": {
+    "prenom": "Prénom",
+    "nom": "NOM",
+    "formation": "BUT1 GEII",
+    "universite": "IUT — Génie Électrique et Informatique Industrielle",
+    "email": "prenom.nom@etudiant.univ.fr",
+    "github": "github.com/prenomnom",
+    "linkedin": "linkedin.com/in/prenomnom",
+    "photo": "",
+    "description": "Étudiant en 1ère année de BUT GEII, passionné par l'électronique, l'automatisme et l'informatique embarquée. Curieux, rigoureux et toujours prêt à relever de nouveaux défis techniques."
   },
-  "nav": [
-    { "label": "Accueil", "href": "#accueil", "active": true },
+  "competences": [
     {
-      "label": "Mes Projets",
-      "href": "#projets",
-      "children": [
-        { "label": "Developper Lua", "href": "#lua" },
-        { "label": "SAÉ BUT 1", "href": "#sae" }
-      ]
+      "categorie": "Électronique",
+      "icone": "⚡",
+      "items": ["Circuits analogiques", "Composants passifs & actifs", "Mesures & oscilloscope", "PCB / câblage"]
     },
     {
-      "label": "Compétences",
-      "href": "#competences",
-      "children": [
-        { "label": "But1", "href": "#but1" }
-      ]
+      "categorie": "Informatique",
+      "icone": "💻",
+      "items": ["Python", "C embarqué", "Arduino", "Bases HTML/CSS"]
     },
-    { "label": "Mon CV", "href": "#cv" }
+    {
+      "categorie": "Automatisme",
+      "icone": "⚙️",
+      "items": ["Grafcet", "Ladder / API Siemens", "Automates programmables", "Capteurs & actionneurs"]
+    },
+    {
+      "categorie": "Outils",
+      "icone": "🛠️",
+      "items": ["LTspice", "Multisim", "Git / GitHub", "Suite Office"]
+    }
   ],
-  "hero": {
-    "title": "Portfolio",
-    "tagline": "Étudiant en BUT Génie électrique et informatique industrielle",
-    "cta": "Découvrir mes projets"
-  },
-  "projets": {
-    "title": "Mes Projets",
-    "sections": [
-      {
-        "id": "iut",
-        "title": "Projets d'IUT",
-        "items": [
-          {
-            "id": "sae",
-            "title": "SAÉ BUT 1",
-            "description": "Situation d'apprentissage et d'évaluation réalisée en première année de BUT GEII. Projet intégrant des compétences en électronique, informatique industrielle et automatisme.",
-            "tags": ["BUT GEII", "IUT", "Électronique"],
-            "href": "#sae"
-          }
-        ]
-      },
-      {
-        "id": "perso",
-        "title": "Projets personnels",
-        "items": [
-          {
-            "id": "lua",
-            "title": "Création d'un studio de développement",
-            "description": "Création et développement d'un studio spécialisé dans le scripting Lua pour Roblox Studio. Développement de jeux et expériences interactives sur la plateforme Roblox.",
-            "tags": ["Lua", "Roblox Studio", "Game Dev"],
-            "href": "https://studiodifferential.github.io/",
-            "external": true
-          }
-        ]
-      }
-    ]
-  },
-  "competences": {
-    "title": "Compétences",
-    "categories": [
-      {
-        "id": "but1",
-        "title": "BUT 1 — GEII",
-        "items": [
-          { "label": "Électronique analogique", "level": 70 },
-          { "label": "Informatique industrielle", "level": 75 },
-          { "label": "Automatisme", "level": 65 },
-          { "label": "Programmation C / Lua", "level": 80 },
-          { "label": "Réseaux industriels", "level": 60 },
-          { "label": "Mathématiques appliquées", "level": 72 }
-        ]
-      }
-    ]
-  },
+  "sae": [
+    {
+      "id": "sae101",
+      "titre": "SAE 1.01 — Réalisation d'un système électronique",
+      "semestre": "S1",
+      "description": "Conception et réalisation d'un montage électronique répondant à un cahier des charges fonctionnel.",
+      "competences": ["Électronique", "Mesures", "CAO"],
+      "tags": ["Analogique", "Prototypage"],
+      "lien": ""
+    },
+    {
+      "id": "sae102",
+      "titre": "SAE 1.02 — Initiation au développement logiciel",
+      "semestre": "S1",
+      "description": "Développement d'une application en Python pour traiter des données issues de capteurs.",
+      "competences": ["Python", "Algorithmique", "Interface utilisateur"],
+      "tags": ["Logiciel", "Python"],
+      "lien": ""
+    },
+    {
+      "id": "sae103",
+      "titre": "SAE 1.03 — Installation et configuration réseau",
+      "semestre": "S1",
+      "description": "Mise en place d'une infrastructure réseau locale avec configuration des équipements actifs.",
+      "competences": ["Réseau", "Configuration", "Sécurité"],
+      "tags": ["Réseau", "Système"],
+      "lien": ""
+    },
+    {
+      "id": "sae201",
+      "titre": "SAE 2.01 — Système automatisé",
+      "semestre": "S2",
+      "description": "Programmation d'un automate Siemens S7 pour piloter un système de tri automatique.",
+      "competences": ["Ladder", "Grafcet", "API"],
+      "tags": ["Automatisme", "Siemens"],
+      "lien": ""
+    },
+    {
+      "id": "sae202",
+      "titre": "SAE 2.02 — Projet intégrateur",
+      "semestre": "S2",
+      "description": "Projet pluridisciplinaire alliant électronique, informatique et automatisme autour d'un prototype fonctionnel.",
+      "competences": ["Électronique", "Informatique", "Automatisme"],
+      "tags": ["Intégration", "Travail d'équipe"],
+      "lien": ""
+    }
+  ],
+  "projets_perso": [
+    {
+      "id": "proj1",
+      "titre": "Station météo Arduino",
+      "description": "Capteur de température/humidité connecté à un afficheur LCD, avec export des données sur PC.",
+      "technos": ["Arduino", "C++", "DHT22", "I2C"],
+      "lien": "",
+      "image": ""
+    },
+    {
+      "id": "proj2",
+      "titre": "Domotique chambre",
+      "description": "Contrôle de l'éclairage et de la prise de courant via un Raspberry Pi et une application web maison.",
+      "technos": ["Raspberry Pi", "Python", "Flask", "GPIO"],
+      "lien": "",
+      "image": ""
+    }
+  ],
   "cv": {
-    "title": "Mon CV",
-    "intro": "Étudiant motivé en BUT GEII, passionné par l'électronique, l'informatique industrielle et le développement logiciel.",
-    "sections": [
+    "formations": [
       {
-        "type": "formation",
-        "title": "Formation",
-        "items": [
-          {
-            "date": "2023 – présent",
-            "label": "BUT Génie Électrique et Informatique Industrielle",
-            "detail": "IUT — Formation en cours"
-          }
-        ]
+        "annee": "2023 — 2024",
+        "diplome": "BUT Génie Électrique et Informatique Industrielle — Année 1",
+        "etablissement": "IUT de [Ville]",
+        "mention": ""
       },
       {
-        "type": "experience",
-        "title": "Expérience",
-        "items": [
-          {
-            "date": "Personnel",
-            "label": "Studio de développement Lua / Roblox",
-            "detail": "Scripting, conception de jeux, gestion de projet"
-          }
-        ]
+        "annee": "2023",
+        "diplome": "Baccalauréat STI2D — Spécialité SIN",
+        "etablissement": "Lycée [Nom]",
+        "mention": "Mention Bien"
       }
-    ]
+    ],
+    "experiences": [
+      {
+        "annee": "Été 2023",
+        "poste": "Stage d'observation",
+        "entreprise": "Entreprise [Nom]",
+        "description": "Découverte du milieu professionnel en maintenance industrielle."
+      }
+    ],
+    "langues": [
+      { "langue": "Français", "niveau": "Langue maternelle" },
+      { "langue": "Anglais", "niveau": "B1 — Lu, écrit, parlé" },
+      { "langue": "Espagnol", "niveau": "A2 — Notions" }
+    ],
+    "centres_interet": ["Électronique DIY", "Impression 3D", "Jeux vidéo", "Randonnée"]
   }
 }

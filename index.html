@@ -3,391 +3,332 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfolio — Cabel Alexandre, étudiant en BUT Génie électrique et informatique industrielle" />
-  <title>Cabel Alexandre — Portfolio</title>
+  <title>Portfolio BUT1 GEII</title>
   <link rel="stylesheet" href="style.css" />
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Sora:wght@400;500;600&display=swap" rel="stylesheet" />
 </head>
 <body>
 
-<div class="noise"></div>
+  <!-- Grille décorative -->
+  <div class="hero-grid" aria-hidden="true"></div>
 
-<!-- NAV -->
-<nav id="main-nav">
-  <div class="nav-inner">
-    <a class="nav-logo" href="#accueil">
-      <span class="dot"></span>
-      <span id="nav-logo-text">Cabel Alexandre</span>
+  <!-- ═══════════════════════════════════════
+       BARRE DE NAVIGATION
+  ════════════════════════════════════════ -->
+  <nav id="navbar">
+    <a href="#" class="nav-brand" onclick="showPage('accueil')">
+      <span class="bracket">&lt;</span>
+      <span id="nav-name">Prénom NOM</span>
+      <span class="bracket">/&gt;</span>
     </a>
-    <ul class="nav-links" id="nav-links"></ul>
-    <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+
+    <!-- Burger mobile -->
+    <div class="nav-burger" id="burger" aria-label="Menu" role="button" tabindex="0">
       <span></span><span></span><span></span>
-    </button>
-  </div>
-</nav>
+    </div>
 
-<!-- MAIN -->
-<main>
-  <!-- HERO -->
-  <section id="accueil">
-    <div class="hero-inner">
-      <div class="hero-content">
-        <div class="hero-badge">
-          <span class="indicator"></span>
-          <span id="hero-badge-text">BUT GEII</span>
-        </div>
-        <h1 class="hero-name">
-          <span id="hero-name-first">Cabel</span><br>
-          <span class="highlight" id="hero-name-last">Alexandre</span>
-        </h1>
-        <p class="hero-tagline" id="hero-tagline">Étudiant en BUT Génie électrique et informatique industrielle</p>
-        <a class="hero-cta" href="#projets" id="hero-cta">
-          <span>Découvrir mes projets</span>
-          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-            <path d="M5 12h14M12 5l7 7-7 7"/>
-          </svg>
-        </a>
-        <div class="hero-stats" id="hero-stats"></div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#" data-page="accueil"   class="active">Accueil</a></li>
+      <li><a href="#" data-page="sae"               >SAE</a></li>
+      <li><a href="#" data-page="perso"             >Projets</a></li>
+      <li><a href="#" data-page="competences"       >Compétences</a></li>
+      <li><a href="#" data-page="cv"                >CV</a></li>
+    </ul>
+  </nav>
+
+  <!-- ═══════════════════════════════════════
+       PAGE — ACCUEIL
+  ════════════════════════════════════════ -->
+  <main id="page-accueil" class="page active">
+    <section class="hero">
+      <p class="hero-eyebrow">Portfolio étudiant · BUT1 GEII</p>
+      <h1>
+        <span id="hero-prenom">Prénom</span><br>
+        <em id="hero-nom">NOM</em>
+      </h1>
+      <p class="hero-desc" id="hero-desc">
+        Chargement…
+      </p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" onclick="showPage('sae')">Voir mes SAE →</button>
+        <button class="btn btn-outline"  onclick="showPage('cv')">Télécharger le CV</button>
       </div>
-      <div class="hero-visual">
-        <div class="avatar-ring">
-          <div class="avatar-orbs">
-            <div class="orb orb-1"></div>
-            <div class="orb orb-2"></div>
+
+      <div class="hero-stats" id="hero-stats">
+        <!-- injecté via JS -->
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══════════════════════════════════════
+       PAGE — SAE
+  ════════════════════════════════════════ -->
+  <main id="page-sae" class="page">
+    <div class="container">
+      <h2 class="section-title">Projets SAE</h2>
+      <p class="section-subtitle">Situations d'Apprentissage et d'Évaluation</p>
+
+      <div class="filter-bar" id="sae-filters">
+        <button class="filter-btn active" data-filter="all">Tous</button>
+        <button class="filter-btn" data-filter="S1">Semestre 1</button>
+        <button class="filter-btn" data-filter="S2">Semestre 2</button>
+      </div>
+
+      <div class="cards-grid" id="sae-grid">
+        <!-- injecté via JS -->
+      </div>
+    </div>
+  </main>
+
+  <!-- ═══════════════════════════════════════
+       PAGE — PROJETS PERSO
+  ════════════════════════════════════════ -->
+  <main id="page-perso" class="page">
+    <div class="container">
+      <h2 class="section-title">Projets personnels</h2>
+      <p class="section-subtitle">Réalisations en dehors du cursus</p>
+
+      <div class="cards-grid" id="perso-grid">
+        <!-- injecté via JS -->
+      </div>
+    </div>
+  </main>
+
+  <!-- ═══════════════════════════════════════
+       PAGE — COMPÉTENCES
+  ════════════════════════════════════════ -->
+  <main id="page-competences" class="page">
+    <div class="container">
+      <h2 class="section-title">Compétences</h2>
+      <p class="section-subtitle">Techniques & outils maîtrisés</p>
+
+      <div class="skills-grid" id="skills-grid">
+        <!-- injecté via JS -->
+      </div>
+    </div>
+  </main>
+
+  <!-- ═══════════════════════════════════════
+       PAGE — CV
+  ════════════════════════════════════════ -->
+  <main id="page-cv" class="page">
+    <div class="container">
+      <h2 class="section-title">Curriculum Vitæ</h2>
+      <p class="section-subtitle">Parcours & expériences</p>
+
+      <div class="cv-layout">
+        <!-- Colonne gauche -->
+        <div>
+          <div class="cv-section">
+            <h3 class="cv-section-title">Formation</h3>
+            <div id="cv-formations"></div>
           </div>
-          <div class="avatar-inner">⚡</div>
+          <div class="cv-section">
+            <h3 class="cv-section-title">Expériences</h3>
+            <div id="cv-experiences"></div>
+          </div>
+        </div>
+
+        <!-- Colonne droite -->
+        <div>
+          <div class="cv-section">
+            <h3 class="cv-section-title">Langues</h3>
+            <div id="cv-langues"></div>
+          </div>
+          <div class="cv-section">
+            <h3 class="cv-section-title">Centres d'intérêt</h3>
+            <div id="cv-interets"></div>
+          </div>
+          <div class="cv-section">
+            <h3 class="cv-section-title">Contact</h3>
+            <div id="cv-contact"></div>
+          </div>
         </div>
       </div>
     </div>
-    <div class="scroll-hint">
-      <div class="scroll-mouse"></div>
-      <span>Scroll</span>
-    </div>
-  </section>
+  </main>
 
-  <div class="divider"></div>
+  <!-- ═══════════════════════════════════════
+       SCRIPT
+  ════════════════════════════════════════ -->
+  <script>
+    /* ── Navigation ───────────────────────────── */
 
-  <!-- PROJETS -->
-  <section id="projets">
-    <p class="section-label">Réalisations</p>
-    <h2 class="section-title" id="projects-title">Mes Projets</h2>
-    <p class="section-sub">Projets académiques et personnels développés durant mon parcours.</p>
-    <div id="projects-container"></div>
-  </section>
+    function showPage(id) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
 
-  <div class="divider"></div>
+      const page = document.getElementById('page-' + id);
+      if (page) page.classList.add('active');
 
-  <!-- COMPÉTENCES -->
-  <section id="competences">
-    <p class="section-label">Savoir-faire</p>
-    <h2 class="section-title" id="skills-title">Compétences</h2>
-    <p class="section-sub">Domaines techniques maîtrisés au cours de ma formation.</p>
-    <div class="skills-grid" id="skills-container"></div>
-  </section>
+      const link = document.querySelector(`[data-page="${id}"]`);
+      if (link) link.classList.add('active');
 
-  <div class="divider"></div>
+      // Fermer le menu mobile
+      document.getElementById('nav-links').classList.remove('open');
 
-  <!-- CV -->
-  <section id="cv">
-    <p class="section-label">Parcours</p>
-    <h2 class="section-title" id="cv-title">Mon CV</h2>
-    <p class="section-sub">Formation et expériences clés.</p>
-    <div class="cv-wrapper" id="cv-container"></div>
-  </section>
-</main>
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
 
-<!-- FOOTER -->
-<footer>
-  <div class="footer-inner">
-    <span class="footer-logo" id="footer-logo">Cabel Alexandre</span>
-    <span class="footer-copy" id="footer-copy">© 2024 — Portfolio étudiant</span>
-    <span class="footer-badge">BUT GEII</span>
-  </div>
-</footer>
-
-<script>
-// ─── Icons ────────────────────────────────────────────────────────────────────
-const ICONS = {
-  sae:  '🔧',
-  lua:  '🎮',
-  formation: '🎓',
-  experience: '💼',
-  default: '📁'
-};
-
-// ─── Helpers ──────────────────────────────────────────────────────────────────
-function svgArrow(size = 14) {
-  return `<svg width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>`;
-}
-function svgExternal(size = 13) {
-  return `<svg width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>`;
-}
-
-// ─── Build Nav ────────────────────────────────────────────────────────────────
-function buildNav(data) {
-  const ul = document.getElementById('nav-links');
-  data.nav.forEach(item => {
-    const li = document.createElement('li');
-    li.className = 'nav-item';
-    const a = document.createElement('a');
-    a.href = item.href;
-    a.textContent = item.label;
-    if (item.active) a.classList.add('active');
-    li.appendChild(a);
-
-    if (item.children && item.children.length) {
-      const drop = document.createElement('div');
-      drop.className = 'dropdown';
-      item.children.forEach(child => {
-        const ca = document.createElement('a');
-        ca.href = child.href;
-        ca.textContent = child.label;
-        drop.appendChild(ca);
+    // Liens nav
+    document.querySelectorAll('.nav-links a').forEach(a => {
+      a.addEventListener('click', e => {
+        e.preventDefault();
+        showPage(a.dataset.page);
       });
-      li.appendChild(drop);
+    });
+
+    // Burger
+    const burger = document.getElementById('burger');
+    burger.addEventListener('click', () => {
+      document.getElementById('nav-links').classList.toggle('open');
+    });
+
+    // Navbar scrolled
+    window.addEventListener('scroll', () => {
+      document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 10);
+    });
+
+    // Filtres SAE
+    document.getElementById('sae-filters').addEventListener('click', e => {
+      if (!e.target.classList.contains('filter-btn')) return;
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      e.target.classList.add('active');
+      const f = e.target.dataset.filter;
+      document.querySelectorAll('#sae-grid .card').forEach(card => {
+        card.style.display = (f === 'all' || card.dataset.sem === f) ? '' : 'none';
+      });
+    });
+
+    /* ── Chargement des données JSON ─────────── */
+
+    fetch('data.json')
+      .then(r => r.json())
+      .then(data => {
+        buildNav(data.identite);
+        buildHero(data);
+        buildSAE(data.sae);
+        buildPerso(data.projets_perso);
+        buildCompetences(data.competences);
+        buildCV(data);
+      })
+      .catch(() => console.warn('data.json introuvable — données par défaut affichées.'));
+
+    /* ── Identité / Nav ───────────────────────── */
+    function buildNav(id) {
+      document.getElementById('nav-name').textContent = id.prenom + ' ' + id.nom;
+      document.title = 'Portfolio — ' + id.prenom + ' ' + id.nom;
     }
-    ul.appendChild(li);
-  });
-}
 
-// ─── Build Hero Stats ─────────────────────────────────────────────────────────
-function buildHeroStats(data) {
-  const container = document.getElementById('hero-stats');
-  const stats = [
-    { num: '1ère', label: 'Année BUT' },
-    { num: '2',    label: 'Projets IUT' },
-    { num: 'Lua',  label: 'Studio perso' }
-  ];
-  stats.forEach(s => {
-    const div = document.createElement('div');
-    div.className = 'stat';
-    div.innerHTML = `<span class="stat-num">${s.num}</span><span class="stat-label">${s.label}</span>`;
-    container.appendChild(div);
-  });
-}
+    /* ── Hero ─────────────────────────────────── */
+    function buildHero(data) {
+      const id = data.identite;
+      document.getElementById('hero-prenom').textContent = id.prenom;
+      document.getElementById('hero-nom').textContent    = id.nom;
+      document.getElementById('hero-desc').textContent   = id.description;
 
-// ─── Build Projects ───────────────────────────────────────────────────────────
-function buildProjects(data) {
-  const container = document.getElementById('projects-container');
-  data.projets.sections.forEach(section => {
-    const group = document.createElement('div');
-    group.className = 'projects-group reveal';
-    const groupTitle = document.createElement('h3');
-    groupTitle.className = 'projects-group-title';
-    groupTitle.textContent = section.title;
-    group.appendChild(groupTitle);
-
-    const grid = document.createElement('div');
-    grid.className = 'projects-grid';
-
-    section.items.forEach(item => {
-      const card = document.createElement('div');
-      card.className = 'project-card';
-
-      const icon = ICONS[item.id] || ICONS.default;
-      const tagsHtml = item.tags.map(t => `<span class="tag">${t}</span>`).join('');
-      const linkHtml = item.external
-        ? `<a class="project-link" href="${item.href}" target="_blank" rel="noopener">Voir le projet ${svgExternal()}</a>`
-        : `<a class="project-link" href="${item.href}">Voir le projet ${svgArrow()}</a>`;
-
-      card.innerHTML = `
-        <div class="project-icon">${icon}</div>
-        <div class="project-title">${item.title}</div>
-        <p class="project-desc">${item.description}</p>
-        <div class="project-tags">${tagsHtml}</div>
-        ${linkHtml}
-      `;
-      grid.appendChild(card);
-    });
-
-    group.appendChild(grid);
-    container.appendChild(group);
-  });
-}
-
-// ─── Build Skills ─────────────────────────────────────────────────────────────
-function buildSkills(data) {
-  const container = document.getElementById('skills-container');
-  data.competences.categories.forEach(cat => {
-    const card = document.createElement('div');
-    card.className = 'skill-category reveal';
-
-    const title = document.createElement('div');
-    title.className = 'skill-category-title';
-    title.textContent = cat.title;
-    card.appendChild(title);
-
-    cat.items.forEach(skill => {
-      const item = document.createElement('div');
-      item.className = 'skill-item';
-      item.innerHTML = `
-        <div class="skill-top">
-          <span class="skill-name">${skill.label}</span>
-          <span class="skill-pct">${skill.level}%</span>
-        </div>
-        <div class="skill-bar">
-          <div class="skill-fill" data-level="${skill.level}"></div>
-        </div>
-      `;
-      card.appendChild(item);
-    });
-
-    container.appendChild(card);
-  });
-}
-
-// ─── Animate skill bars on scroll ─────────────────────────────────────────────
-function animateSkillBars() {
-  const fills = document.querySelectorAll('.skill-fill');
-  const obs = new IntersectionObserver((entries) => {
-    entries.forEach(e => {
-      if (e.isIntersecting) {
-        const el = e.target;
-        el.style.width = el.dataset.level + '%';
-        obs.unobserve(el);
-      }
-    });
-  }, { threshold: 0.3 });
-  fills.forEach(f => obs.observe(f));
-}
-
-// ─── Build CV ─────────────────────────────────────────────────────────────────
-function buildCV(data) {
-  const container = document.getElementById('cv-container');
-
-  // Intro card
-  const intro = document.createElement('div');
-  intro.className = 'cv-intro reveal';
-  intro.innerHTML = `
-    <div class="cv-intro-icon">👨‍💻</div>
-    <p class="cv-intro-text">${data.cv.intro}</p>
-  `;
-  container.appendChild(intro);
-
-  // Sections
-  data.cv.sections.forEach(section => {
-    const card = document.createElement('div');
-    card.className = 'cv-section reveal';
-    const sectionIcons = { formation: '🎓', experience: '💼' };
-    const icon = sectionIcons[section.type] || '📋';
-    const titleEl = document.createElement('div');
-    titleEl.className = 'cv-section-title';
-    titleEl.innerHTML = `${icon} ${section.title}`;
-    card.appendChild(titleEl);
-
-    section.items.forEach(entry => {
-      const entryEl = document.createElement('div');
-      entryEl.className = 'cv-entry';
-      entryEl.innerHTML = `
-        <span class="cv-date">${entry.date}</span>
-        <div class="cv-content">
-          <div class="cv-label">${entry.label}</div>
-          <div class="cv-detail">${entry.detail}</div>
-        </div>
-      `;
-      card.appendChild(entryEl);
-    });
-
-    container.appendChild(card);
-  });
-}
-
-// ─── Reveal on scroll ─────────────────────────────────────────────────────────
-function initReveal() {
-  const obs = new IntersectionObserver((entries) => {
-    entries.forEach((e, i) => {
-      if (e.isIntersecting) {
-        setTimeout(() => e.target.classList.add('visible'), i * 80);
-        obs.unobserve(e.target);
-      }
-    });
-  }, { threshold: 0.12 });
-  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
-}
-
-// ─── Nav active on scroll ─────────────────────────────────────────────────────
-function initScrollSpy() {
-  const sections = document.querySelectorAll('section[id]');
-  const links = document.querySelectorAll('.nav-item > a');
-  const obs = new IntersectionObserver((entries) => {
-    entries.forEach(e => {
-      if (e.isIntersecting) {
-        links.forEach(l => l.classList.remove('active'));
-        const match = document.querySelector(`.nav-item > a[href="#${e.target.id}"]`);
-        if (match) match.classList.add('active');
-      }
-    });
-  }, { rootMargin: '-40% 0px -55% 0px' });
-  sections.forEach(s => obs.observe(s));
-}
-
-// ─── Mobile menu toggle ───────────────────────────────────────────────────────
-function initMobileMenu() {
-  const btn = document.getElementById('nav-toggle');
-  const links = document.getElementById('nav-links');
-  btn.addEventListener('click', () => {
-    links.classList.toggle('open');
-  });
-  links.addEventListener('click', e => {
-    if (e.target.tagName === 'A') links.classList.remove('open');
-  });
-}
-
-// ─── Nav shrink on scroll ─────────────────────────────────────────────────────
-function initNavShrink() {
-  const nav = document.getElementById('main-nav');
-  window.addEventListener('scroll', () => {
-    if (window.scrollY > 20) {
-      nav.style.borderBottomColor = 'rgba(255,255,255,0.1)';
-    } else {
-      nav.style.borderBottomColor = '';
+      const statsEl = document.getElementById('hero-stats');
+      const stats = [
+        { n: data.sae.length,             label: 'SAE réalisées' },
+        { n: data.projets_perso.length,    label: 'Projets perso' },
+        { n: data.competences.length,      label: 'Domaines' },
+      ];
+      statsEl.innerHTML = stats.map(s => `
+        <div class="stat-item">
+          <span class="stat-number">${s.n}</span>
+          <span class="stat-label">${s.label}</span>
+        </div>`).join('');
     }
-  }, { passive: true });
-}
 
-// ─── Init ─────────────────────────────────────────────────────────────────────
-async function init() {
-  let data;
-  try {
-    const res = await fetch('data.json');
-    data = await res.json();
-  } catch (err) {
-    console.error('Impossible de charger data.json', err);
-    return;
-  }
+    /* ── SAE ──────────────────────────────────── */
+    function buildSAE(sae) {
+      document.getElementById('sae-grid').innerHTML = sae.map(s => `
+        <article class="card" data-sem="${s.semestre}">
+          <p class="card-semestre">${s.semestre}</p>
+          <h3>${s.titre}</h3>
+          <p>${s.description}</p>
+          <div class="card-tags">
+            ${s.competences.map(c => `<span class="tag tag-skill">${c}</span>`).join('')}
+            ${s.tags.map(t => `<span class="tag tag-label">${t}</span>`).join('')}
+          </div>
+          ${s.lien ? `<a href="${s.lien}" class="card-link" target="_blank" rel="noopener">Voir le projet ↗</a>` : ''}
+        </article>`).join('');
+    }
 
-  // Fill static text from JSON
-  document.title = data.site.title + ' — Portfolio';
-  document.getElementById('nav-logo-text').textContent = data.site.title;
-  document.getElementById('hero-badge-text').textContent = 'BUT GEII';
-  document.getElementById('hero-tagline').textContent = data.hero.tagline;
-  document.getElementById('hero-cta').querySelector('span').textContent = data.hero.cta;
-  document.getElementById('projects-title').textContent = data.projets.title;
-  document.getElementById('skills-title').textContent = data.competences.title;
-  document.getElementById('cv-title').textContent = data.cv.title;
-  document.getElementById('footer-logo').textContent = data.site.title;
-  document.getElementById('footer-copy').textContent =
-    '© ' + new Date().getFullYear() + ' — Portfolio étudiant';
+    /* ── Projets perso ────────────────────────── */
+    function buildPerso(projets) {
+      document.getElementById('perso-grid').innerHTML = projets.map(p => `
+        <article class="card card-perso">
+          <h3>${p.titre}</h3>
+          <p>${p.description}</p>
+          ${p.lien ? `<a href="${p.lien}" class="card-link" target="_blank" rel="noopener">Voir le projet ↗</a>` : ''}
+          <div class="card-technos">
+            ${p.technos.map(t => `<span class="techno-chip">${t}</span>`).join('')}
+          </div>
+        </article>`).join('');
+    }
 
-  // Build dynamic sections
-  buildNav(data);
-  buildHeroStats(data);
-  buildProjects(data);
-  buildSkills(data);
-  buildCV(data);
+    /* ── Compétences ──────────────────────────── */
+    function buildCompetences(comp) {
+      document.getElementById('skills-grid').innerHTML = comp.map(c => `
+        <div class="skill-card">
+          <div class="skill-icon">${c.icone}</div>
+          <h3>${c.categorie}</h3>
+          <ul class="skill-items">
+            ${c.items.map(i => `<li>${i}</li>`).join('')}
+          </ul>
+        </div>`).join('');
+    }
 
-  // Init behaviors
-  initReveal();
-  animateSkillBars();
-  initScrollSpy();
-  initMobileMenu();
-  initNavShrink();
-}
+    /* ── CV ───────────────────────────────────── */
+    function buildCV(data) {
+      const cv = data.cv;
+      const id = data.identite;
 
-document.addEventListener('DOMContentLoaded', init);
-</script>
+      // Formations
+      document.getElementById('cv-formations').innerHTML = cv.formations.map(f => `
+        <div class="cv-entry">
+          <p class="cv-entry-date">${f.annee}</p>
+          <h4>${f.diplome}</h4>
+          <p class="cv-sub">${f.etablissement}</p>
+          ${f.mention ? `<p>${f.mention}</p>` : ''}
+        </div>`).join('');
+
+      // Expériences
+      document.getElementById('cv-experiences').innerHTML = cv.experiences.length
+        ? cv.experiences.map(e => `
+          <div class="cv-entry">
+            <p class="cv-entry-date">${e.annee}</p>
+            <h4>${e.poste}</h4>
+            <p class="cv-sub">${e.entreprise}</p>
+            <p>${e.description}</p>
+          </div>`).join('')
+        : '<p style="font-size:0.78rem;color:var(--text-dim)">Aucune expérience renseignée.</p>';
+
+      // Langues
+      document.getElementById('cv-langues').innerHTML = `
+        <div class="lang-list">
+          ${cv.langues.map(l => `
+            <div class="lang-item">
+              <span class="lang-name">${l.langue}</span>
+              <span class="lang-level">${l.niveau}</span>
+            </div>`).join('')}
+        </div>`;
+
+      // Intérêts
+      document.getElementById('cv-interets').innerHTML = `
+        <div class="interests-list">
+          ${cv.centres_interet.map(i => `<span class="interest-chip">${i}</span>`).join('')}
+        </div>`;
+
+      // Contact
+      document.getElementById('cv-contact').innerHTML = `
+        <ul class="skill-items" style="gap:0.7rem">
+          <li><a href="mailto:${id.email}" style="color:var(--accent);text-decoration:none">${id.email}</a></li>
+          ${id.github   ? `<li><a href="https://${id.github}"   target="_blank" rel="noopener" style="color:var(--text-muted);text-decoration:none">${id.github}</a></li>` : ''}
+          ${id.linkedin ? `<li><a href="https://${id.linkedin}" target="_blank" rel="noopener" style="color:var(--text-muted);text-decoration:none">${id.linkedin}</a></li>` : ''}
+        </ul>`;
+    }
+  </script>
+
 </body>
 </html>
