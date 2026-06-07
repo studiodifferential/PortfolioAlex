@@ -1,130 +1,152 @@
 {
-  "identite": {
-    "prenom": "Prénom",
-    "nom": "NOM",
-    "formation": "BUT1 GEII",
-    "universite": "IUT — Génie Électrique et Informatique Industrielle",
-    "email": "prenom.nom@etudiant.univ.fr",
-    "github": "github.com/prenomnom",
-    "linkedin": "linkedin.com/in/prenomnom",
-    "photo": "",
-    "description": "Étudiant en 1ère année de BUT GEII, passionné par l'électronique, l'automatisme et l'informatique embarquée. Curieux, rigoureux et toujours prêt à relever de nouveaux défis techniques."
+  "site": {
+    "name": "differential studio",
+    "tagline": "Expert Roblox Studio Developer",
+    "description": "Building efficient, modular, and reliable Roblox systems — bringing your game ideas to life with clean architecture and polished execution.",
+    "status": "Available for commissions",
+    "discord": "differentialstudio",
+    "responseTime": "Within 24h",
+    "nav": ["Work", "Services", "VFX", "Contact"]
   },
-  "competences": [
+  "stats": [
+    { "value": "50M+", "label": "Contributed Visits" },
+    { "value": "2+", "label": "Years of Experience" },
+    { "value": "Guaranteed", "label": "Client Satisfaction" }
+  ],
+  "projects": [
     {
-      "categorie": "Électronique",
-      "icone": "⚡",
-      "items": ["Circuits analogiques", "Composants passifs & actifs", "Mesures & oscilloscope", "PCB / câblage"]
+      "id": 1,
+      "title": "Donation Game Cutscene",
+      "type": "Paid Commission",
+      "description": "Animated cutscene triggered by donations, with synchronized visual effects and sounds.",
+      "tags": ["UI", "Animation", "DataStore"],
+      "status": "completed"
     },
     {
-      "categorie": "Informatique",
-      "icone": "💻",
-      "items": ["Python", "C embarqué", "Arduino", "Bases HTML/CSS"]
+      "id": 2,
+      "title": "Image Mini Game System",
+      "type": "Paid Commission",
+      "description": "Interactive mini-game based on image recognition with real-time scoring.",
+      "tags": ["Game Mechanics", "UI", "Leaderboard"],
+      "status": "completed"
     },
     {
-      "categorie": "Automatisme",
-      "icone": "⚙️",
-      "items": ["Grafcet", "Ladder / API Siemens", "Automates programmables", "Capteurs & actionneurs"]
+      "id": 3,
+      "title": "Monetization System Fix & Optimization",
+      "type": "Paid Commission",
+      "description": "Full rework and optimization of an existing Game Passes and DevProducts system.",
+      "tags": ["Optimization", "Monetization", "DevProducts"],
+      "status": "completed"
     },
     {
-      "categorie": "Outils",
-      "icone": "🛠️",
-      "items": ["LTspice", "Multisim", "Git / GitHub", "Suite Office"]
+      "id": 4,
+      "title": "Roblox Catalog Shop + Free UGC System",
+      "type": "Paid Commission",
+      "description": "Complete catalog shop with automated free UGC item distribution.",
+      "tags": ["Catalog", "UGC", "DataStore"],
+      "status": "completed"
+    },
+    {
+      "id": 5,
+      "title": "Simple Multiplayer Pressure Plate System",
+      "type": "Paid Commission",
+      "description": "Server-synchronized multiplayer pressure plate mechanic.",
+      "tags": ["Multiplayer", "Mechanics", "Server"],
+      "status": "completed"
     }
   ],
-  "sae": [
+  "services": [
     {
-      "id": "sae101",
-      "titre": "SAE 1.01 — Réalisation d'un système électronique",
-      "semestre": "S1",
-      "description": "Conception et réalisation d'un montage électronique répondant à un cahier des charges fonctionnel.",
-      "competences": ["Électronique", "Mesures", "CAO"],
-      "tags": ["Analogique", "Prototypage"],
-      "lien": ""
+      "icon": "boxes",
+      "title": "Strong OOP Service",
+      "description": "Strong understanding of object-oriented programming in LuaU. Clean, modular, and scalable code architecture for any project size."
     },
     {
-      "id": "sae102",
-      "titre": "SAE 1.02 — Initiation au développement logiciel",
-      "semestre": "S1",
-      "description": "Développement d'une application en Python pour traiter des données issues de capteurs.",
-      "competences": ["Python", "Algorithmique", "Interface utilisateur"],
-      "tags": ["Logiciel", "Python"],
-      "lien": ""
+      "icon": "database",
+      "title": "Data & Save Systems",
+      "description": "Custom leaderboards, DataStores, ProfileService, and save/load frameworks."
     },
     {
-      "id": "sae103",
-      "titre": "SAE 1.03 — Installation et configuration réseau",
-      "semestre": "S1",
-      "description": "Mise en place d'une infrastructure réseau locale avec configuration des équipements actifs.",
-      "competences": ["Réseau", "Configuration", "Sécurité"],
-      "tags": ["Réseau", "Système"],
-      "lien": ""
+      "icon": "layout-dashboard",
+      "title": "UI & Interfaces",
+      "description": "Interactive UI stores, menus, notifications, and client-server synced systems."
     },
     {
-      "id": "sae201",
-      "titre": "SAE 2.01 — Système automatisé",
-      "semestre": "S2",
-      "description": "Programmation d'un automate Siemens S7 pour piloter un système de tri automatique.",
-      "competences": ["Ladder", "Grafcet", "API"],
-      "tags": ["Automatisme", "Siemens"],
-      "lien": ""
+      "icon": "gamepad-2",
+      "title": "Game Mechanics",
+      "description": "Simulators, obbies, missions, quests, daily rewards, round & voting systems."
     },
     {
-      "id": "sae202",
-      "titre": "SAE 2.02 — Projet intégrateur",
-      "semestre": "S2",
-      "description": "Projet pluridisciplinaire alliant électronique, informatique et automatisme autour d'un prototype fonctionnel.",
-      "competences": ["Électronique", "Informatique", "Automatisme"],
-      "tags": ["Intégration", "Travail d'équipe"],
-      "lien": ""
+      "icon": "clapperboard",
+      "title": "Animations & Cutscenes",
+      "description": "Custom cutscenes, player animations, and modular, reusable architecture."
+    },
+    {
+      "icon": "zap",
+      "title": "Optimization & Scalability",
+      "description": "Efficient, modular code to ensure smooth gameplay for any game size or player count."
+    },
+    {
+      "icon": "users",
+      "title": "Team Projects",
+      "description": "Collaborative scripting, integrating seamlessly with your existing development team."
+    },
+    {
+      "icon": "message-circle-question",
+      "title": "Other",
+      "description": "Have a specific need? Reach out and I will put together a custom quote for your project."
     }
   ],
-  "projets_perso": [
+  "vfx": [
     {
-      "id": "proj1",
-      "titre": "Station météo Arduino",
-      "description": "Capteur de température/humidité connecté à un afficheur LCD, avec export des données sur PC.",
-      "technos": ["Arduino", "C++", "DHT22", "I2C"],
-      "lien": "",
-      "image": ""
+      "icon": "sparkles",
+      "title": "Particle Systems",
+      "description": "Custom Roblox particle emitters — fire, smoke, magic, explosions and more, fully optimized for performance."
     },
     {
-      "id": "proj2",
-      "titre": "Domotique chambre",
-      "description": "Contrôle de l'éclairage et de la prise de courant via un Raspberry Pi et une application web maison.",
-      "technos": ["Raspberry Pi", "Python", "Flask", "GPIO"],
-      "lien": "",
-      "image": ""
+      "icon": "wand-2",
+      "title": "Spell & Ability Effects",
+      "description": "Visually stunning skill effects, hit impacts, and ability activations for combat and RPG games."
+    },
+    {
+      "icon": "sun",
+      "title": "Environmental VFX",
+      "description": "Ambient atmosphere effects — weather, fog, rain, god rays, and dynamic lighting setups."
+    },
+    {
+      "icon": "monitor-play",
+      "title": "Screen Effects",
+      "description": "Post-processing blur, color grading, vignette, and full-screen transitions for cinematic moments."
+    },
+    {
+      "icon": "flame",
+      "title": "Destruction & Impact",
+      "description": "Explosions, shockwaves, debris, and destruction effects that sell the weight of every hit."
+    },
+    {
+      "icon": "layers",
+      "title": "UI VFX",
+      "description": "Animated glows, shimmer effects, and particle overlays to make your UI feel alive and premium."
     }
   ],
-  "cv": {
-    "formations": [
-      {
-        "annee": "2023 — 2024",
-        "diplome": "BUT Génie Électrique et Informatique Industrielle — Année 1",
-        "etablissement": "IUT de [Ville]",
-        "mention": ""
-      },
-      {
-        "annee": "2023",
-        "diplome": "Baccalauréat STI2D — Spécialité SIN",
-        "etablissement": "Lycée [Nom]",
-        "mention": "Mention Bien"
-      }
+  "contact": {
+    "title": "Let's Build Something Amazing",
+    "subtitle": "Have a project in mind? Fill out the form or reach out directly on Discord for a faster response.",
+    "serviceTypes": [
+      "Data & Save Systems",
+      "UI & Interfaces",
+      "Game Mechanics",
+      "Trading & Economy",
+      "Animations & Cutscenes",
+      "Optimization",
+      "VFX",
+      "Team Project",
+      "Other"
     ],
-    "experiences": [
-      {
-        "annee": "Été 2023",
-        "poste": "Stage d'observation",
-        "entreprise": "Entreprise [Nom]",
-        "description": "Découverte du milieu professionnel en maintenance industrielle."
-      }
-    ],
-    "langues": [
-      { "langue": "Français", "niveau": "Langue maternelle" },
-      { "langue": "Anglais", "niveau": "B1 — Lu, écrit, parlé" },
-      { "langue": "Espagnol", "niveau": "A2 — Notions" }
-    ],
-    "centres_interet": ["Électronique DIY", "Impression 3D", "Jeux vidéo", "Randonnée"]
+    "paymentTypes": ["Robux", "PayPal", "Bank Transfer", "Other"]
+  },
+  "footer": {
+    "year": 2026,
+    "rights": "All rights reserved."
   }
 }
